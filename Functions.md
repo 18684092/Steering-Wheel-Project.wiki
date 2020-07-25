@@ -1,18 +1,18 @@
 # Functions
 
-### void testHapticAbilitiy();
-### bool checkDuration(Uint32 mS);
-### bool checkDelay(Uint32 dly);
-### bool checkAttackLength(Uint32 aLen);
-### bool checkFadeLength(Uint32 fLen);
+### testHapticAbilitiy
+### checkDuration
+### checkDelay
+### checkAttackLength
+### checkFadeLength
 ### bool checkEnvelopeTime(Uint32 mS, Uint32 aLen, Uint32 fLen);
-bool checkIterations(Uint32 iterations);
-bool checkLevel(Uint16 level);
-bool checkFadeLevel(Uint16 fLvl);
-bool checkSatLevel(Uint16 sat);
-bool checkCoEfLevel(Sint16 coef);
-bool checkDeadband(Uint16 dead);
-bool checkCentre(Sint16 centre);
+### bool checkIterations(Uint32 iterations);
+### bool checkLevel(Uint16 level);
+### bool checkFadeLevel(Uint16 fLvl);
+### bool checkSatLevel(Uint16 sat);
+### bool checkCoEfLevel(Sint16 coef);
+### bool checkDeadband(Uint16 dead);
+### bool checkCentre(Sint16 centre);
 bool checkAttackLevel(Uint16 aLvl);
 bool checkEffectNumber(unsigned int effect);
 bool checkHaptic();
