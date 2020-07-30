@@ -5,25 +5,25 @@
 ### checkDelay
 ### checkAttackLength
 ### checkFadeLength
-### bool checkEnvelopeTime(Uint32 mS, Uint32 aLen, Uint32 fLen);
-### bool checkIterations(Uint32 iterations);
-### bool checkLevel(Uint16 level);
-### bool checkFadeLevel(Uint16 fLvl);
-### bool checkSatLevel(Uint16 sat);
-### bool checkCoEfLevel(Sint16 coef);
-### bool checkDeadband(Uint16 dead);
-### bool checkCentre(Sint16 centre);
-bool checkAttackLevel(Uint16 aLvl);
-bool checkEffectNumber(unsigned int effect);
-bool checkHaptic();
-bool checkParamsConstant(Uint32 mS, Uint16 lvl);
-bool checkParamsEnvelope(Uint32 mS, Uint32 dly, Uint32 aLen, Uint16 aLvl, Uint32 fLen, Uint16 fLvl);
-bool checkParamsPeriod(Uint32 mS, Uint16 lvl, Uint32 period, int dir, unsigned int type);
-bool checkParamsCondition(unsigned int type, Uint32 mS, Uint32 dly, Uint16 rSat, Uint16 lSat, Sint16 rCo, Sint16 lCo, Uint16 dead, Sint16 centre);
-bool checkStartLevel(Sint16 start);
-bool checkEndLevel(Sint16 end);
-bool checkRampType(unsigned int type);
-bool checkDirection(unsigned int dir);
+### checkEnvelopeTime
+### checkIterations
+### checkLevel
+### checkFadeLevel
+### checkSatLevel
+### checkCoEfLevel
+### checkDeadband
+### checkCentre
+### checkAttackLevel
+### checkEffectNumber
+### checkHaptic
+### checkParamsConstant
+### checkParamsEnvelope
+### checkParamsPeriod
+### checkParamsCondition
+### checkStartLevel
+### checkEndLevel
+### checkRampType
+### checkDirection
 bool checkPeriodType(unsigned int type);
 bool checkConditionType(unsigned int type);
 bool checkGain(int gain);
