@@ -2,7 +2,7 @@
 ### [setConstantForce](https://github.com/18684092/Steering-Wheel-Project/wiki/setConstantForce)
 ### testHapticAbilitiy
 ### [checkDuration](https://github.com/18684092/Steering-Wheel-Project/wiki/checkDuration)
-### checkDelay
+### [checkDelay](https://github.com/18684092/Steering-Wheel-Project/wiki/checkDelay)
 ### checkAttackLength
 ### checkFadeLength
 ### checkEnvelopeTime
