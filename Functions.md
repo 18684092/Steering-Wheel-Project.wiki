@@ -1,6 +1,6 @@
 # Functions
-### [setConstantForce](https://github.com/18684092/Steering-Wheel-Project/wiki/setConstantForce)
-### testHapticAbilitiy
+### calibrate
+
 ### [checkDuration](https://github.com/18684092/Steering-Wheel-Project/wiki/checkDuration)
 ### [checkDelay](https://github.com/18684092/Steering-Wheel-Project/wiki/checkDelay)
 ### checkAttackLength
@@ -66,6 +66,7 @@
 ### validHaptic
 ### numEffectsPlaying
 ### resetEffect
+### [setConstantForce](https://github.com/18684092/Steering-Wheel-Project/wiki/setConstantForce)
 ### setLeft
 ### setRight
 ### setLeftWithEnv
@@ -80,13 +81,14 @@
 ### setFriction
 ### setRampLeft
 ### setRampRight
+### testHapticAbilitiy
 ### getPosition
 ### getAngle
 ### calculateAngle
 ### calculatePosition
 ### stopEffect
 ### isEffectRunning
-### calibrate
+
 ### gotoAngle
 ### gotoAngleSlow
 ### gotoAngleFast
