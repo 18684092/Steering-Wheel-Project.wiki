@@ -24,33 +24,32 @@
 ### checkEndLevel
 ### checkRampType
 ### checkDirection
-bool checkPeriodType(unsigned int type);
-bool checkConditionType(unsigned int type);
-bool checkGain(int gain);
-void destroyEffect(unsigned int effect);
-void destroyAllEffects();
-Sint16 findLeftLock();
-Sint16 findRightLock();
-Sint16 findJitter();
-void setDir(int dir, int& left_right, int& up_down);
-void setPeriodType(int type, int& sdl_type);
-void setConditionType(int type, int& sdl_type);
-bool setConstantForce(Uint32 mS, Uint16 lvl, int dir, Uint32 dly, Uint32 aLen, Uint16 aLvl, Uint32 fLen, Uint16 fLvl);
-bool setPeriod(unsigned int type, Uint32 mS, Uint32 period, Sint16 offset, Uint16 phase, Uint16 lvl, int dir, Uint32 dly, Uint32 aLen, Uint16 aLvl, 
-     Uint32 fLen, Uint16 fLvl);
-bool setCondition(unsigned int type, Uint32 mS, Uint32 dly, Uint16 rSat, Uint16 lSat, Sint16 rCo, Sint16 lCo, Uint16 dead, Sint16 centre);
-bool setRampForce(Uint32 mS, int dir, Uint32 dly, Sint16 start, Sint16 end, Uint32 aLen, Uint16 aLvl, Uint32 fLen, Uint16 fLvl, int type);
-int setenv(const char* name, const char* value, int overwrite);
-int uploadEffect();
-Uint16 scaleLevel(Uint16 lvl);
-void profileD(int dir);
-Wheel(const std::string name, bool debug = false);
-~Wheel();
-bool hasSine();
-bool hasConstant();
-bool hasLeftRight();
-bool hasTriangle();
-bool hasSawUp();
+### checkPeriodType
+### checkConditionType
+### checkGain
+### destroyEffect
+### destroyAllEffects
+### findLeftLock
+### findRightLock
+### findJitter
+### setDir
+### setPeriodType
+### setConditionType
+### setConstantForce
+### setPeriod
+### setCondition
+### setRampForce
+### setenv
+### uploadEffect
+### scaleLevel
+### profileD
+### Wheel
+### ~Wheel
+### hasSine
+### hasConstant
+### hasLeftRight
+### hasTriangle
+### hasSawUp
 bool hasSawDown();
 bool hasRamp();
 bool hasSpring();
