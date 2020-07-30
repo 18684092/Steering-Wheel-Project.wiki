@@ -2,10 +2,10 @@
 **Access:** Private
 
 
-**Prototype: **bool checkAttackLength(Uint32 aLen)
+**Prototype:** bool checkAttackLength(Uint32 aLen)
 
 
-**Parameters: **Uint32 aLen is time in milliseconds.
+**Parameters:** Uint32 aLen is time in milliseconds.
 
 
 **Return Value:** Boolean true if within range, false otherwise.
