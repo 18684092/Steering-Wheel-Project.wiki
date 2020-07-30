@@ -1,7 +1,7 @@
 # Functions
 ### [calibrate](https://github.com/18684092/Steering-Wheel-Project/wiki/calibrate)
 ### [calculateAngle](https://github.com/18684092/Steering-Wheel-Project/wiki/calculateAngle)
-### calculatePosition
+### [calculatePosition](https://github.com/18684092/Steering-Wheel-Project/wiki/calculatePosition)
 ### [checkDuration](https://github.com/18684092/Steering-Wheel-Project/wiki/checkDuration)
 ### [checkDelay](https://github.com/18684092/Steering-Wheel-Project/wiki/checkDelay)
 ### checkAttackLength
