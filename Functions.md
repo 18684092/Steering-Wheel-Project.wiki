@@ -5,8 +5,8 @@
 ### [checkDelay](https://github.com/18684092/Steering-Wheel-Project/wiki/checkDelay)
 ### [checkDuration](https://github.com/18684092/Steering-Wheel-Project/wiki/checkDuration)
 
-### checkAttackLength
-### checkFadeLength
+### [checkAttackLength](https://github.com/18684092/Steering-Wheel-Project/wiki/checkAttackLength)
+### [checkFadeLength](https://github.com/18684092/Steering-Wheel-Project/wiki/checkFadeLength)
 ### checkEnvelopeTime
 ### checkIterations
 ### checkLevel
