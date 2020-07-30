@@ -22,6 +22,6 @@ Jitter is a term used when the wheel’s position is not constant even when the 
 Since this is a very crude calibration function it can be reworked and enhanced. Internal variables leftLock, rightLock, jitter and centre are set by this function. Damper, Friction, Inertia and Spring effects obviously effect the forcing of the wheel position.
 
 
-**Related Functions:** gotoAngle(), findJitter(), findLeftLock(), findRightLock(), calibrate(), getAngle(), getPosition(), getCentre(), calculateAngle(), getLeftLock(), getRightLock()   
+**Related Functions:** gotoAngle(), findJitter(), findLeftLock(), findRightLock(), [calibrate](https://github.com/18684092/Steering-Wheel-Project/wiki/calibrate), getAngle(), getPosition(), getCentre(), calculateAngle(), getLeftLock(), getRightLock()   
 
 
