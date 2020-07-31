@@ -11,7 +11,7 @@
 ### [checkFadeLength](https://github.com/18684092/Steering-Wheel-Project/wiki/checkFadeLength)
 ### [checkIterations](https://github.com/18684092/Steering-Wheel-Project/wiki/checkIterations)
 ### [checkLevel](https://github.com/18684092/Steering-Wheel-Project/wiki/checkLevel)
-### checkFadeLevel
+### [checkFadeLevel](https://github.com/18684092/Steering-Wheel-Project/wiki/checkFadeLevel)
 ### checkSatLevel
 ### checkCoEfLevel
 ### checkDeadband
