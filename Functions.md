@@ -7,7 +7,7 @@
 
 ### [checkAttackLength](https://github.com/18684092/Steering-Wheel-Project/wiki/checkAttackLength)
 ### [checkFadeLength](https://github.com/18684092/Steering-Wheel-Project/wiki/checkFadeLength)
-### checkEnvelopeTime
+### [checkEnvelopeTime](https://github.com/18684092/Steering-Wheel-Project/wiki/checkEnvelopeTime)
 ### checkIterations
 ### checkLevel
 ### checkFadeLevel
