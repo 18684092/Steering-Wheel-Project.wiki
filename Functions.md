@@ -6,10 +6,11 @@
 ### [checkDuration](https://github.com/18684092/Steering-Wheel-Project/wiki/checkDuration)
 
 ### [checkAttackLength](https://github.com/18684092/Steering-Wheel-Project/wiki/checkAttackLength)
-### [checkFadeLength](https://github.com/18684092/Steering-Wheel-Project/wiki/checkFadeLength)
+
 ### [checkEnvelopeTime](https://github.com/18684092/Steering-Wheel-Project/wiki/checkEnvelopeTime)
+### [checkFadeLength](https://github.com/18684092/Steering-Wheel-Project/wiki/checkFadeLength)
 ### [checkIterations](https://github.com/18684092/Steering-Wheel-Project/wiki/checkIterations)
-### checkLevel
+### [checkLevel](https://github.com/18684092/Steering-Wheel-Project/wiki/checkLevel)
 ### checkFadeLevel
 ### checkSatLevel
 ### checkCoEfLevel
